@@ -1,16 +1,16 @@
 **Hello there 👋, I'm Serhat Turan!**
 
-I am a Mathematics graduate from Dokuz Eylul University with a deep passion for Data Science, Machine Learning and AI. I believe that with great data comes great responsibility, and I enjoy turning complex problems and messy datasets into practical solutions. From building machine learning models to developing AI applications, I'm always interested in understanding how things work under the hood.
+I am a Mathematics graduate from Dokuz Eylul University with a deep passion for Data Science, Machine Learning and AI. I enjoy tackling complex problems, exploring messy datasets and turning mathematical and analytical ideas into practical solutions. I am particularly interested in building intelligent applications and understanding how things work under the hood.
 
 Here is what I am up to:
 
-🔭 I'm currently working on: An independent GPU architecture research project using the open-source Vortex GPU, exploring how hardware components and their relationships can be represented and analysed. I'm also continuing to explore machine learning, AI applications and predictive modelling.
+🔭 I'm currently working on: An independent GPU architecture research project using the open-source Vortex GPU, exploring how hardware components interact and how their relationships can be represented and optimized. I'm also developing AI applications, including financial document intelligence and machine learning solutions.
 
-🌱 I'm currently learning: Advanced machine learning, statistical modelling, anomaly detection, LLM applications and the fundamentals of GPU architecture.
+🌱 I'm currently learning: Advanced machine learning, statistical modelling, anomaly detection, LLM applications and GPU architecture. Always exploring something new!
 
-🛠️ My technical stack: Python (Pandas, NumPy, Scikit-learn, PyTorch), SQL, R, LightGBM, XGBoost, Power BI and Tableau. I also work with FastAPI, Streamlit, RAG systems and locally hosted LLMs. I enjoy building complete applications, engineering data pipelines and developing predictive models.
+🛠️ My technical stack: Python (Pandas, NumPy, Scikit-learn, PyTorch), SQL, R, LightGBM, XGBoost, Power BI and Tableau. I enjoy building machine learning models, data pipelines, RAG applications and end-to-end AI projects.
 
-⚡ When I'm not coding: You can find me going to the gym, gaming, playing chess (1800 Elo currently), baking, cooking, or hanging out with friends. I'll be back (to the keyboard) right after!
+⚡ When I'm not coding: You can find me going to the gym, gaming, playing chess, baking, cooking, or hanging out with friends. I'll be back (to the keyboard) right after!
 
 📫 How to reach me: LinkedIn or Email.
 
