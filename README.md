@@ -3,6 +3,7 @@
 I am a Mathematics graduate from Dokuz Eylul University with a deep passion for Data Science, Machine Learning and AI. I enjoy tackling complex problems, exploring messy datasets and turning mathematical and analytical ideas into practical solutions. I am particularly interested in building intelligent applications and understanding how things work under the hood.
 
 Here is what I am up to:
+I was doing a side project that was supposed be like 300 lines of code for a simple job. Now it is more than 6000 lines it is going well.
 
 🔭 I'm currently working on: An independent GPU architecture research project using the open-source Vortex GPU, exploring how hardware components interact and how their relationships can be represented and optimized. I'm also developing AI applications, including financial document intelligence and machine learning solutions.
 
